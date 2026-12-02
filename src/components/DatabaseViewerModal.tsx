@@ -239,7 +239,7 @@ export const DatabaseViewerModal: React.FC<DatabaseViewerModalProps> = ({
             <div>
               <div className="flex items-center gap-2">
                 <h3 className="font-serif text-lg sm:text-xl font-bold text-[#3D3D3D]">
-                  JyotishVani Central Database
+                  BhavishyaJaano.com Central Database
                 </h3>
                 <span className="px-2.5 py-0.5 rounded-full bg-[#EDF3EC] text-[#5C6B5A] text-[10px] font-bold border border-[#8B9D83]/30">
                   Firestore-Ready

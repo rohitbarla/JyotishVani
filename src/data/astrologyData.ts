@@ -389,7 +389,7 @@ export const VERIFIED_ASTROLOGERS: Astrologer[] = [
     avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
     education: "M.A. in Jyotish Shastra, Banaras Hindu University",
     cities: ["New Delhi", "Varanasi", "Noida"],
-    clinicAddress: "JyotishVani Kendra, 3rd Floor, Lotus Tower, Connaught Place, New Delhi",
+    clinicAddress: "BhavishyaJaano.com Kendra, 3rd Floor, Lotus Tower, Connaught Place, New Delhi",
     bio: "Renowned across North India for precise Dasha timing and practical sattvic remedies that produce tangible life breakthroughs without superstition.",
     availableNext: "Available Today at 3:30 PM"
   },

@@ -126,7 +126,7 @@ export const KendraStaffPortalPage: React.FC<KendraStaffPortalPageProps> = ({
     kendraLocation: "Kashi Vishwanath Corridor, Varanasi & Connaught Place, New Delhi",
     kendraStatus: "open",
     upiId: "9560169988@pthdfc",
-    upiPayeeName: "JyotishVani Kendra",
+    upiPayeeName: "BhavishyaJaano.com Kendra",
     trialDays: 3,
     planPrices: {
       trial: 0,
@@ -803,14 +803,14 @@ export const KendraStaffPortalPage: React.FC<KendraStaffPortalPageProps> = ({
         const origin = window.location.origin;
         setBroadcastData({
           subject: `🕉️ Dainik Vedic Rashifal & Shubh Muhurat • ${sub.zodiacSign}`,
-          emailText: `Pranam ${sub.name} Ji,\n\nHere is your daily Vedic Rashifal for ${sub.zodiacSign}.\nToday's Shubh Muhurat: ${panchang.shubhMuhurat || panchang.abhijitMuhurat}\nRahu Kaal (Avoid): ${panchang.rahuKaal}\n\nSattvic Upaya: Perform Surya Namaskar and chant Gayatri Mantra.\n\n📅 Book Appointment with Astrologer: ${origin}/#offline-connect\nDirect Kendra Helpline: +91 9560169988\n\n— JyotishVani Kendra`,
+          emailText: `Pranam ${sub.name} Ji,\n\nHere is your daily Vedic Rashifal for ${sub.zodiacSign}.\nToday's Shubh Muhurat: ${panchang.shubhMuhurat || panchang.abhijitMuhurat}\nRahu Kaal (Avoid): ${panchang.rahuKaal}\n\nSattvic Upaya: Perform Surya Namaskar and chant Gayatri Mantra.\n\n📅 Book Appointment with Astrologer: ${origin}/#offline-connect\nDirect Kendra Helpline: +91 9560169988\n\n— BhavishyaJaano.com Kendra`,
         });
       }
     } catch {
       const origin = window.location.origin;
       setBroadcastData({
         subject: `🕉️ Dainik Vedic Rashifal & Shubh Muhurat • ${sub.zodiacSign}`,
-        emailText: `Pranam ${sub.name} Ji,\n\nHere is your daily Vedic Rashifal for ${sub.zodiacSign}.\nToday's Shubh Muhurat: ${panchang.shubhMuhurat || panchang.abhijitMuhurat}\nRahu Kaal (Avoid): ${panchang.rahuKaal}\n\nSattvic Upaya: Perform Surya Namaskar and chant Gayatri Mantra.\n\n📅 Book Appointment with Astrologer: ${origin}/#offline-connect\nDirect Kendra Helpline: +91 9560169988\n\n— JyotishVani Kendra`,
+        emailText: `Pranam ${sub.name} Ji,\n\nHere is your daily Vedic Rashifal for ${sub.zodiacSign}.\nToday's Shubh Muhurat: ${panchang.shubhMuhurat || panchang.abhijitMuhurat}\nRahu Kaal (Avoid): ${panchang.rahuKaal}\n\nSattvic Upaya: Perform Surya Namaskar and chant Gayatri Mantra.\n\n📅 Book Appointment with Astrologer: ${origin}/#offline-connect\nDirect Kendra Helpline: +91 9560169988\n\n— BhavishyaJaano.com Kendra`,
       });
     } finally {
       setLoadingBroadcastData(false);
@@ -976,7 +976,7 @@ export const KendraStaffPortalPage: React.FC<KendraStaffPortalPageProps> = ({
               ॐ
             </div>
             <span className="font-serif italic text-lg font-bold text-[#3D3D3D]">
-              JyotishVani Kendra
+              BhavishyaJaano.com Kendra
             </span>
           </div>
 
@@ -1183,7 +1183,7 @@ export const KendraStaffPortalPage: React.FC<KendraStaffPortalPageProps> = ({
           <div>
             <div className="flex items-center gap-2">
               <h1 className="font-serif text-lg sm:text-xl font-bold text-[#3D3D3D]">
-                JyotishVani Kendra Staff Portal
+                BhavishyaJaano.com Kendra Staff Portal
               </h1>
               <span className="hidden sm:inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#EDF3EC] text-[#5C6B5A] text-[10px] font-bold border border-[#8B9D83]/30">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#8B9D83] animate-pulse" />
@@ -1216,7 +1216,7 @@ export const KendraStaffPortalPage: React.FC<KendraStaffPortalPageProps> = ({
           {/* Download Codebase ZIP */}
           <a
             href="/api/download-zip"
-            download="jyotishvani-source-code.zip"
+            download="bhavishyajaano-source-code.zip"
             className="px-3.5 py-1.5 rounded-xl border border-[#8B9D83] bg-[#EDF3EC] hover:bg-[#dbe7d7] text-[#5C6B5A] text-xs font-bold transition-colors cursor-pointer flex items-center gap-1.5 shadow-2xs"
             title="Download Complete Application Source Code as ZIP"
           >
@@ -2540,7 +2540,7 @@ export const KendraStaffPortalPage: React.FC<KendraStaffPortalPageProps> = ({
                   <p>⚠️ <strong>राहुकाल (वर्ज्य):</strong> {panchang.rahuKaal}</p>
                   {panchang.festivalNote && <p>🌸 <strong>विशेष पर्व/व्रत:</strong> {panchang.festivalNote}</p>}
                   <p className="text-[10px] text-[#7A7A7A] pt-2 border-t border-[#8B9D83]/20">
-                    — ज्योतिर्वाणी वैदिक अनुसन्धान केन्द्र, काशी विश्वनाथ (हेल्पलाइन: 9560169988)
+                    — BhavishyaJaano.com वैदिक अनुसन्धान केन्द्र, काशी विश्वनाथ (हेल्पलाइन: 9560169988)
                   </p>
                 </div>
               </div>
@@ -2552,7 +2552,7 @@ export const KendraStaffPortalPage: React.FC<KendraStaffPortalPageProps> = ({
       {/* FOOTER OF STAFF PORTAL */}
       <footer className="border-t border-[#E8E6DF] bg-white/60 py-4 px-6 text-center text-xs text-[#7A7A7A] mt-8">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-2 max-w-7xl mx-auto">
-          <span>JyotishVani Kendra Administration &amp; Astrological Staff Console</span>
+          <span>BhavishyaJaano.com Kendra Administration &amp; Astrological Staff Console</span>
           <button
             onClick={onNavigateHome}
             className="text-[#5C6B5A] hover:underline cursor-pointer font-semibold"
@@ -3068,7 +3068,7 @@ export const KendraStaffPortalPage: React.FC<KendraStaffPortalPageProps> = ({
                   <div className="font-bold text-[#5C6B5A] pb-1.5 mb-1.5 border-b border-[#8B9D83]/20">
                     Subject: {broadcastData?.subject || `🕉️ Dainik Vedic Rashifal • ${broadcastModalSub.zodiacSign}`}
                   </div>
-                  {broadcastData?.emailText || `Pranam ${broadcastModalSub.name} Ji,\n\nHere is your daily Vedic Rashifal for ${broadcastModalSub.zodiacSign}.\nToday's Shubh Muhurat: ${panchang.shubhMuhurat || panchang.abhijitMuhurat}\nRahu Kaal (Avoid): ${panchang.rahuKaal}\n\nSattvic Upaya: Perform Surya Namaskar and chant Gayatri Mantra.\n\n— JyotishVani Kendra`}
+                  {broadcastData?.emailText || `Pranam ${broadcastModalSub.name} Ji,\n\nHere is your daily Vedic Rashifal for ${broadcastModalSub.zodiacSign}.\nToday's Shubh Muhurat: ${panchang.shubhMuhurat || panchang.abhijitMuhurat}\nRahu Kaal (Avoid): ${panchang.rahuKaal}\n\nSattvic Upaya: Perform Surya Namaskar and chant Gayatri Mantra.\n\n— BhavishyaJaano.com Kendra`}
                 </div>
               )}
             </div>

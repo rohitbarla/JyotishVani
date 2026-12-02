@@ -902,14 +902,14 @@ app.post("/api/admin/request-otp", async (req, res) => {
     const transportInfo = getEmailTransport(config);
     if (transportInfo.isConfigured && transportInfo.transporter) {
       await transportInfo.transporter.sendMail({
-        from: `"${config.senderName || 'JyotishVani Kendra'}" <${transportInfo.senderFrom}>`,
+        from: `"${config.senderName || 'BhavishyaJaano.com Kendra'}" <${transportInfo.senderFrom}>`,
         to: targetEmail,
         subject: `🔐 Kendra Admin Verification Passcode: ${code}`,
-        text: `Namaste Administrator,\n\nYour one-time security passcode to access the JyotishVani Kendra Administration Console is:\n\n${code}\n\nThis passcode is valid for 10 minutes.\n\n— JyotishVani Kendra Security`,
+        text: `Namaste Administrator,\n\nYour one-time security passcode to access the BhavishyaJaano.com Kendra Administration Console is:\n\n${code}\n\nThis passcode is valid for 10 minutes.\n\n— BhavishyaJaano.com Kendra Security`,
         html: `
           <div style="font-family: Arial, sans-serif; max-width: 500px; margin: 0 auto; padding: 24px; border: 1px solid #E8E6DF; border-radius: 16px; background-color: #FFFFFF;">
             <div style="text-align: center; margin-bottom: 20px;">
-              <h2 style="color: #3D3D3D; margin: 0 0 6px 0;">JyotishVani Kendra</h2>
+              <h2 style="color: #3D3D3D; margin: 0 0 6px 0;">BhavishyaJaano.com Kendra</h2>
               <span style="background: #F0EDDF; color: #5C6B5A; padding: 4px 12px; border-radius: 12px; font-size: 11px; font-weight: bold; text-transform: uppercase;">Admin Security Clearance</span>
             </div>
             <p style="color: #4A4A4A; font-size: 14px; line-height: 1.5;">Namaste Administrator,</p>
@@ -2174,13 +2174,13 @@ function generateCodebaseZip(): string | null {
   if (!fs.existsSync(privateDir)) {
     fs.mkdirSync(privateDir, { recursive: true });
   }
-  const zipFile = path.join(privateDir, "jyotishvani-source-code.zip");
+  const zipFile = path.join(privateDir, "bhavishyajaano-source-code.zip");
 
   try {
     const pythonScript = `import os, zipfile
 zip_path = r"${zipFile.replace(/\\/g, "/")}"
 excluded_dirs = {"node_modules", ".git", "dist", ".vite", "__pycache__", ".system_generated", "data"}
-excluded_files = {"jyotishvani-source-code.zip", "database.json"}
+excluded_files = {"bhavishyajaano-source-code.zip", "database.json"}
 with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as zipf:
     for root, dirs, files in os.walk("."):
         dirs[:] = [d for d in dirs if d not in excluded_dirs and not d.startswith(".")]
@@ -2208,7 +2208,7 @@ app.get("/*.zip", (req, res) => {
 app.get("/api/download-zip", requireAdminAuth, (req, res) => {
   const zipFile = generateCodebaseZip();
   if (zipFile && fs.existsSync(zipFile)) {
-    res.setHeader("Content-Disposition", 'attachment; filename="jyotishvani-source-code.zip"');
+    res.setHeader("Content-Disposition", 'attachment; filename="bhavishyajaano-source-code.zip"');
     res.setHeader("Content-Type", "application/zip");
     res.sendFile(zipFile);
   } else {
@@ -2260,8 +2260,8 @@ app.post("/api/book-astrologer", (req, res) => {
     city: String(city || "New Delhi Centre").trim().slice(0, 60),
     notes: String(notes || "General Kundali & Life Guidance").trim().slice(0, 300),
     status: "Confirmed",
-    meetingLink: mode !== "offline" ? `https://meet.jyotishvani.live/${bookingId}` : null,
-    clinicAddress: mode === "offline" ? "JyotishVani Kendra, 3rd Floor, Lotus Tower, Connaught Place, New Delhi" : null,
+    meetingLink: mode !== "offline" ? `https://meet.bhavishyajaano.com/${bookingId}` : null,
+    clinicAddress: mode === "offline" ? "BhavishyaJaano.com Kendra, 3rd Floor, Lotus Tower, Connaught Place, New Delhi" : null,
     createdAt: new Date().toISOString(),
   };
 
@@ -2340,7 +2340,7 @@ function getEmailTransport(config: any) {
   return {
     transporter: null,
     isConfigured: false,
-    senderFrom: config.senderEmail || "horoscope@jyotishvani.live",
+    senderFrom: config.senderEmail || "horoscope@bhavishyajaano.com",
     host,
     user,
     port,
@@ -2452,7 +2452,7 @@ async function executeSchedulerRun(
         emailDeliveryMode = "smtp";
         try {
           const sendResult = await transportInfo.transporter.sendMail({
-            from: `"${config.senderName || 'Acharya JyotishVani Kendra'}" <${transportInfo.senderFrom}>`,
+            from: `"${config.senderName || 'Acharya BhavishyaJaano.com Kendra'}" <${transportInfo.senderFrom}>`,
             to: targetEmail,
             subject: emailContent.subject,
             text: emailContent.text,
@@ -2794,7 +2794,7 @@ const handleSendTestEmail = async (req: express.Request, res: express.Response) 
 
     if (transportInfo.isConfigured && transportInfo.transporter) {
       const sendResult = await transportInfo.transporter.sendMail({
-        from: `"${config.senderName || 'Acharya JyotishVani Kendra'}" <${transportInfo.senderFrom}>`,
+        from: `"${config.senderName || 'Acharya BhavishyaJaano.com Kendra'}" <${transportInfo.senderFrom}>`,
         to: recipient,
         subject: emailContent.subject,
         text: emailContent.text,
@@ -3077,14 +3077,14 @@ app.post("/api/admin/scheduler/test-smtp", requireAdminAuth, async (req, res) =>
     const recipient = testRecipient || user;
     if (recipient && recipient.includes("@")) {
       const sendResult = await transporter.sendMail({
-        from: `"${config.senderName || 'Acharya JyotishVani Kendra'}" <${user}>`,
+        from: `"${config.senderName || 'Acharya BhavishyaJaano.com Kendra'}" <${user}>`,
         to: recipient,
-        subject: "✨ JyotishVani Kendra: SMTP Live Connection Verified",
+        subject: "✨ BhavishyaJaano.com Kendra: SMTP Live Connection Verified",
         text: "Namaste! This is an automated verification confirmation that your SMTP email dispatch server is successfully connected and authorized for Daily Vedic Horoscope transmissions.",
         html: `
           <div style="font-family:sans-serif;max-width:560px;margin:auto;padding:24px;border:1px solid #E8E6DF;border-radius:12px;background:#FAF9F6;">
             <div style="background:#5C6B5A;color:#FFF;padding:16px;border-radius:8px;text-align:center;">
-              <h2 style="margin:0;font-size:20px;">JyotishVani Kendra</h2>
+              <h2 style="margin:0;font-size:20px;">BhavishyaJaano.com Kendra</h2>
               <p style="margin:4px 0 0 0;font-size:12px;opacity:0.9;">SMTP Live Dispatch Engine Verified</p>
             </div>
             <div style="padding:16px 0;color:#3D3D3D;line-height:1.6;font-size:14px;">
@@ -3094,7 +3094,7 @@ app.post("/api/admin/scheduler/test-smtp", requireAdminAuth, async (req, res) =>
                 <strong>Status:</strong> Active &bull; Verified at ${new Date().toLocaleString("en-IN")}
               </div>
             </div>
-            <p style="font-size:11px;color:#888;text-align:center;margin:0;">JyotishVani Kendra • +91 9560169988</p>
+            <p style="font-size:11px;color:#888;text-align:center;margin:0;">BhavishyaJaano.com Kendra • +91 9560169988</p>
           </div>
         `,
       });
@@ -3188,7 +3188,7 @@ async function startServer() {
   }
 
   app.listen(PORT, "0.0.0.0", () => {
-    console.log(`JyotishVani Horoscope Server running on http://0.0.0.0:${PORT}`);
+    console.log(`BhavishyaJaano.com Horoscope Server running on http://0.0.0.0:${PORT}`);
     startDailyEmailScheduler();
     console.log(`[Email Scheduler] Background Daily Horoscope Job service started.`);
   });

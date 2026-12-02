@@ -52,7 +52,7 @@ function getEmailTransport(config: any) {
   return {
     transporter: null,
     isConfigured: false,
-    senderFrom: config.senderEmail || "confirmations@jyotishvani.live",
+    senderFrom: config.senderEmail || "confirmations@bhavishyajaano.com",
   };
 }
 
@@ -86,7 +86,7 @@ export async function sendSubscriptionConfirmation(
   const devoteeWebsiteUrl = appUrl.startsWith("http") ? appUrl : `https://${appUrl}`;
 
   // 1. Compose WhatsApp Confirmation Message
-  const whatsappMessage = `🕉️ *JYOTISHVANI KENDRA - SUBSCRIPTION CONFIRMED* 🕉️
+  const whatsappMessage = `🕉️ *BHAVISHYAJAANO.COM KENDRA - SUBSCRIPTION CONFIRMED* 🕉️
 
 Pranam *${devoteeName}*,
 Your daily Vedic astrology subscription is now successfully confirmed and active!
@@ -135,7 +135,7 @@ Shubh Aarambh! 🌺`;
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Subscription Confirmed - JyotishVani Kendra</title>
+  <title>Subscription Confirmed - BhavishyaJaano.com Kendra</title>
 </head>
 <body style="margin: 0; padding: 24px; background-color: #FAF9F6; font-family: 'Georgia', serif; color: #2D2D2D;">
   <table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width: 620px; margin: 0 auto; background-color: #FFFFFF; border: 1px solid #E8E6DF; border-radius: 20px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,0.04);">
@@ -143,7 +143,7 @@ Shubh Aarambh! 🌺`;
     <tr>
       <td style="background-color: #3D4A3E; padding: 28px 24px; text-align: center; color: #FFFFFF;">
         <div style="font-size: 28px; line-height: 1;">🕉️</div>
-        <h1 style="font-size: 20px; font-weight: normal; margin: 8px 0 4px 0; letter-spacing: 1px; color: #E8E6DF;">ज्योतिर्वाणी केंद्र • JYOTISHVANI</h1>
+        <h1 style="font-size: 20px; font-weight: normal; margin: 8px 0 4px 0; letter-spacing: 1px; color: #E8E6DF;">भविष्य जानो • BHAVISHYAJAANO.COM</h1>
         <p style="font-size: 11px; margin: 0; color: #C5D1C2; text-transform: uppercase; letter-spacing: 2px;">Vedic Astrology &amp; Daily Planetary Guidance</p>
       </td>
     </tr>
@@ -160,7 +160,7 @@ Shubh Aarambh! 🌺`;
         </h2>
 
         <p style="font-size: 14px; line-height: 1.6; color: #555555; margin: 0 0 20px 0;">
-          Your subscription to JyotishVani Daily Vedic Horoscope has been confirmed. You will receive your daily horoscope, auspicious Muhurat, and Panchang updates directly via <strong>${channel}</strong> and <strong>Email</strong>.
+          Your subscription to BhavishyaJaano.com Daily Vedic Horoscope has been confirmed. You will receive your daily horoscope, auspicious Muhurat, and Panchang updates directly via <strong>${channel}</strong> and <strong>Email</strong>.
         </p>
 
         <!-- Subscription Details Card -->
@@ -215,7 +215,7 @@ Shubh Aarambh! 🌺`;
     <!-- Footer -->
     <tr>
       <td style="background-color: #FAF9F6; border-top: 1px solid #E8E6DF; padding: 18px 24px; text-align: center; font-size: 11px; color: #9A9A9A;">
-        JyotishVani Kendra • Vedic Astronomical Ephemeris &amp; Astrological Heritage<br>
+        BhavishyaJaano.com Kendra • Vedic Astronomical Ephemeris &amp; Astrological Heritage<br>
         Connaught Place, New Delhi • Helpline: +91 9560169988
       </td>
     </tr>
@@ -226,11 +226,11 @@ Shubh Aarambh! 🌺`;
     if (transportInfo.isConfigured && transportInfo.transporter) {
       try {
         await transportInfo.transporter.sendMail({
-          from: `"JyotishVani Kendra" <${transportInfo.senderFrom}>`,
+          from: `"BhavishyaJaano.com Kendra" <${transportInfo.senderFrom}>`,
           to: targetEmail,
-          subject: `🕉️ Subscription Confirmed: Welcome to JyotishVani Daily Vedic Horoscope (+91 ${cleanMobile})`,
+          subject: `🕉️ Subscription Confirmed: Welcome to BhavishyaJaano.com Daily Vedic Horoscope (+91 ${cleanMobile})`,
           html: emailHtml,
-          text: `Pranam ${devoteeName},\n\nYour JyotishVani Vedic Daily Horoscope subscription is confirmed!\n\nMobile: +91 ${cleanMobile}\nPlan: ${planName}\nZodiac: ${sign}\nDelivery Time: ${deliveryTime}\nValid Until: ${validUntilStr}\n\nDevotee Website: ${devoteeWebsiteUrl}\n\nHelpline: +91 9560169988`,
+          text: `Pranam ${devoteeName},\n\nYour BhavishyaJaano.com Vedic Daily Horoscope subscription is confirmed!\n\nMobile: +91 ${cleanMobile}\nPlan: ${planName}\nZodiac: ${sign}\nDelivery Time: ${deliveryTime}\nValid Until: ${validUntilStr}\n\nDevotee Website: ${devoteeWebsiteUrl}\n\nHelpline: +91 9560169988`,
         });
         emailSent = true;
         console.log(`[Confirmation Email] Successfully sent to ${targetEmail}`);

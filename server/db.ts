@@ -193,7 +193,7 @@ export interface DynamicSettings {
   kendraLocation: string; // "Kashi Vishwanath Corridor, Varanasi & Delhi NCR Kendra"
   kendraStatus: "open" | "closed";
   upiId: string; // "9560169988@pthdfc"
-  upiPayeeName: string; // "JyotishVani Kendra"
+  upiPayeeName: string; // "BhavishyaJaano.com Kendra"
   trialDays: number; // 3
   planPrices: {
     trial: number; // 0
@@ -396,7 +396,7 @@ const initialSeedData: DatabaseSchema = {
     kendraLocation: "Kashi Vishwanath Corridor, Varanasi & Connaught Place, New Delhi",
     kendraStatus: "open",
     upiId: "9560169988@pthdfc",
-    upiPayeeName: "JyotishVani Kendra",
+    upiPayeeName: "BhavishyaJaano.com Kendra",
     trialDays: 3,
     planPrices: {
       trial: 0,
@@ -439,8 +439,8 @@ const initialSeedData: DatabaseSchema = {
     enabled: true,
     scheduleTime: "07:00 AM",
     frequency: "daily",
-    senderName: "Acharya JyotishVani Kendra",
-    senderEmail: "horoscope@jyotishvani.live",
+    senderName: "Acharya BhavishyaJaano.com Kendra",
+    senderEmail: "horoscope@bhavishyajaano.com",
     subjectTemplate: "🌟 Your Daily Vedic Horoscope & Shubh Muhurat - {{date}}",
     includePanchang: true,
     includeRemedies: true,
@@ -1297,7 +1297,7 @@ class DocumentDatabase {
 <body>
   <div class="container">
     <div class="header">
-      <h1>JyotishVani Kendra</h1>
+      <h1>BhavishyaJaano.com Kendra</h1>
       <p>Daily Personalized Vedic Horoscope • ${dateStr}</p>
     </div>
     <div class="content">
@@ -1351,9 +1351,9 @@ class DocumentDatabase {
       </p>
     </div>
     <div class="footer">
-      <p>JyotishVani Kendra • Vedic Astrology Consultation Centre</p>
-      <p>Helpline & Support: <a href="tel:${this.db.settings.helplineNumber}">+91 ${this.db.settings.helplineNumber}</a> • Email: support@jyotishvani.live</p>
-      <p style="margin-top: 8px; font-size: 10px; color: #A0A0A0;">Sent via JyotishVani Automated Daily Email Scheduler to ${sub.email || "devotee email"}.</p>
+      <p>BhavishyaJaano.com Kendra • Vedic Astrology Consultation Centre</p>
+      <p>Helpline & Support: <a href="tel:${this.db.settings.helplineNumber}">+91 ${this.db.settings.helplineNumber}</a> • Email: support@bhavishyajaano.com</p>
+      <p style="margin-top: 8px; font-size: 10px; color: #A0A0A0;">Sent via BhavishyaJaano.com Automated Daily Email Scheduler to ${sub.email || "devotee email"}.</p>
     </div>
   </div>
 </body>
@@ -1361,7 +1361,7 @@ class DocumentDatabase {
     `.trim();
 
     const text = `
-JYOTISHVANI KENDRA - DAILY PERSONALIZED VEDIC HOROSCOPE
+BHAVISHYAJAANO.COM KENDRA - DAILY PERSONALIZED VEDIC HOROSCOPE
 Date: ${dateStr}
 Recipient: ${sub.name} (${sub.zodiacSign})
 Subscription: ${tierName}
@@ -1387,7 +1387,7 @@ Direct Kendra Helpline: +91 ${this.db.settings.helplineNumber}
 
 --- KENDRA HELPLINE ---
 Phone: +91 ${this.db.settings.helplineNumber}
-Sent via JyotishVani Daily Scheduler.
+Sent via BhavishyaJaano.com Daily Scheduler.
     `.trim();
 
     return {
@@ -1485,7 +1485,7 @@ Sent via JyotishVani Daily Scheduler.
     const summary = `${sign}: ${info.forecast.slice(0, 110)}...`;
     const websiteUrl = devoteeWebsiteUrl || "https://ais-dev-qy2e5uwllij24bppgp6ci6-72004684266.asia-east1.run.app";
 
-    const text = `🕉️ *JYOTISHVANI KENDRA - DAINIK VEDIC RASHIFAL* 🕉️
+    const text = `🕉️ *BHAVISHYAJAANO.COM KENDRA - DAINIK VEDIC RASHIFAL* 🕉️
 📅 *${dateStr}*
 Pranam *${devoteeName} Ji* 🙏
 
@@ -1609,7 +1609,7 @@ _May the cosmic grace of Surya and Navagrahas bring peace, health & prosperity t
     const tithi = todayPanchang?.tithi || "Shukla Paksha";
 
     // Compact single/double segment SMS text
-    const compactText = `🕉️ JYOTISHVANI DAINIK RASHIFAL (${dateStr})
+    const compactText = `🕉️ BHAVISHYAJAANO.COM DAINIK RASHIFAL (${dateStr})
 Pranam ${devoteeName} Ji.
 Rashi: ${sign.toUpperCase()}
 Forecast: ${info.forecast}
@@ -1619,7 +1619,7 @@ Full Kundali & Panchang: ${websiteUrl}
 Helpline: +91 ${this.db.settings.helplineNumber}`;
 
     // Standard complete SMS text
-    const text = `🕉️ JYOTISHVANI KENDRA - DAINIK VEDIC RASHIFAL
+    const text = `🕉️ BHAVISHYAJAANO.COM KENDRA - DAINIK VEDIC RASHIFAL
 Date: ${dateStr}
 Pranam ${devoteeName} Ji 🙏
 

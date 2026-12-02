@@ -75,7 +75,7 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
   // UPI payment state
   const [upiSettings, setUpiSettings] = useState({
     upiId: "9560169988@pthdfc",
-    upiPayeeName: "JyotishVani Kendra",
+    upiPayeeName: "BhavishyaJaano.com Kendra",
   });
   const [utrNumber, setUtrNumber] = useState("");
   const [paymentConfirmed, setPaymentConfirmed] = useState(false);
@@ -106,7 +106,7 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
         if (data?.settings?.upiId) {
           setUpiSettings({
             upiId: data.settings.upiId,
-            upiPayeeName: data.settings.upiPayeeName || "JyotishVani Kendra",
+            upiPayeeName: data.settings.upiPayeeName || "BhavishyaJaano.com Kendra",
           });
         }
         if (data?.settings?.planPrices) {
@@ -1222,7 +1222,7 @@ export const RegistrationModal: React.FC<RegistrationModalProps> = ({
             {paymentMode === "upi_manual" && (
               <div className="p-4 rounded-2xl bg-[#FAF9F6] border border-[#E8E6DF] space-y-3 mb-4">
                 <label className="block text-xs font-bold text-[#4A4A4A]">
-                  JyotishVani Kendra Official UPI VPA
+                  BhavishyaJaano.com Kendra Official UPI VPA
                 </label>
                 <div className="flex items-center gap-2 p-2.5 rounded-xl bg-white border border-[#E8E6DF]">
                   <span className="font-mono font-bold text-sm text-[#3D3D3D] flex-1">

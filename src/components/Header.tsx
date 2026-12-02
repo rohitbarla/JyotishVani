@@ -206,7 +206,7 @@ export const Header: React.FC<HeaderProps> = ({
           <div>
             <div className="flex items-center gap-2">
               <span className="font-serif italic text-2xl text-[#3D3D3D] tracking-tight">
-                JyotishVani
+                BhavishyaJaano.com
               </span>
               <span className="text-[9px] font-bold uppercase tracking-[0.2em] px-2 py-0.5 bg-[#F0EDDF] text-[#8B9D83] rounded-full border border-[#E8E6DF]">
                 Vedic
@@ -334,7 +334,7 @@ export const Header: React.FC<HeaderProps> = ({
                 onClick={() => setShowLogoutConfirm(true)}
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white hover:bg-rose-50 border border-[#E8E6DF] hover:border-rose-300 text-xs font-semibold text-[#666] hover:text-rose-700 transition-all cursor-pointer shadow-2xs group"
                 id="header-direct-logout-btn"
-                title="Log out from JyotishVani"
+                title="Log out from BhavishyaJaano.com"
               >
                 <LogOut className="w-3.5 h-3.5 text-rose-500 group-hover:scale-110 transition-transform" />
                 <span className="hidden sm:inline">Log Out</span>

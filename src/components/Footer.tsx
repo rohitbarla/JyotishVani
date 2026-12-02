@@ -34,7 +34,7 @@ export const Footer: React.FC<FooterProps> = ({
                 <Sun className="w-5 h-5" />
               </div>
               <span className="font-serif text-2xl font-bold tracking-tight text-[#3D3D3D]">
-                JyotishVani
+                BhavishyaJaano.com
               </span>
             </div>
 
@@ -158,7 +158,7 @@ export const Footer: React.FC<FooterProps> = ({
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-[#CB997E]" />
-                <span className="text-[#5C6B5A]">support@jyotishvani.live</span>
+                <span className="text-[#5C6B5A]">support@bhavishyajaano.com</span>
               </li>
               <li className="text-[11px] text-[#7A7A7A] pt-1">
                 Mon - Sun: 6:00 AM - 10:00 PM IST
@@ -258,7 +258,7 @@ export const Footer: React.FC<FooterProps> = ({
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-2 text-[11px] text-[#AFAFAF]">
             <p>
-              &copy; {new Date().getFullYear()} JyotishVani. All rights reserved. Registered under Indian Spiritual &amp; Cultural Heritage Guidelines.
+              &copy; {new Date().getFullYear()} BhavishyaJaano.com. All rights reserved. Registered under Indian Spiritual &amp; Cultural Heritage Guidelines.
             </p>
             {handleStaffClick && (
               <button

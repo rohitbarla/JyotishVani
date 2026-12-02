@@ -78,7 +78,7 @@ export async function sendDirectSms(options: DirectSmsOptions): Promise<DirectSm
       to: formattedE164,
       gateway: "simulated_sms",
       status: "delivered",
-      details: `Dispatched via JyotishVani Simulated SMS Engine to +91 ${cleanMobile} (Audit ID: ${simId}).`,
+      details: `Dispatched via BhavishyaJaano.com Simulated SMS Engine to +91 ${cleanMobile} (Audit ID: ${simId}).`,
       timestamp: nowIso,
       smsUrl,
       iosSmsUrl,

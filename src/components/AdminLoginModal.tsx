@@ -294,7 +294,7 @@ export const AdminLoginModal: React.FC<AdminLoginModalProps> = ({
 
         <div className="mt-6 pt-4 border-t border-[#E8E6DF] text-center">
           <p className="text-[10px] text-[#AFAFAF] uppercase tracking-wider">
-            Protected by JyotishVani Kendra Role-Based Access Control
+            Protected by BhavishyaJaano.com Kendra Role-Based Access Control
           </p>
         </div>
       </div>

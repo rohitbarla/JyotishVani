@@ -54,9 +54,9 @@ export const HoroscopePreview: React.FC<HoroscopePreviewProps> = ({
       day: "numeric",
     });
 
-    const portalUrl = typeof window !== "undefined" ? window.location.origin : "https://jyotishvani.com";
+    const portalUrl = typeof window !== "undefined" ? window.location.origin : "https://bhavishyajaano.com";
 
-    return `🕉️ *JYOTISHVANI KENDRA - DAINIK VEDIC RASHIFAL* 🕉️
+    return `🕉️ *BHAVISHYAJAANO.COM KENDRA - DAINIK VEDIC RASHIFAL* 🕉️
 ✨ *${targetSign.name} (${targetSign.vedicName})* ${targetSign.symbol}
 📅 *${today}*
 
@@ -89,7 +89,7 @@ _May Surya and the Navagrahas illuminate your path with peace and prosperity!_ �
     if (navigator.share) {
       try {
         await navigator.share({
-          title: `🕉️ JyotishVani Daily Horoscope • ${targetSign.name}`,
+          title: `🕉️ BhavishyaJaano.com Daily Horoscope • ${targetSign.name}`,
           text: text,
           url: window.location.origin,
         });

@@ -43,8 +43,8 @@ export const EmailSchedulerTab: React.FC<EmailSchedulerTabProps> = ({
     enabled: true,
     scheduleTime: "07:00 AM",
     frequency: "daily",
-    senderName: "Acharya JyotishVani Kendra",
-    senderEmail: "horoscope@jyotishvani.live",
+    senderName: "Acharya BhavishyaJaano.com Kendra",
+    senderEmail: "horoscope@bhavishyajaano.com",
     subjectTemplate: "🌟 Your Daily Vedic Horoscope & Shubh Muhurat - {{date}}",
     includePanchang: true,
     includeRemedies: true,
@@ -801,7 +801,7 @@ export const EmailSchedulerTab: React.FC<EmailSchedulerTabProps> = ({
               type="text"
               value={config.senderName}
               onChange={(e) => setConfig({ ...config, senderName: e.target.value })}
-              placeholder="Acharya JyotishVani Kendra"
+              placeholder="Acharya BhavishyaJaano.com Kendra"
               className="w-full px-3.5 py-2.5 rounded-2xl bg-[#FAF9F6] border border-[#E8E6DF] text-xs font-bold text-[#3D3D3D] focus:outline-none focus:border-[#5C6B5A]"
             />
             <span className="text-[11px] text-[#7A7A7A] mt-1 block">Appears in devotees' inboxes</span>
@@ -816,7 +816,7 @@ export const EmailSchedulerTab: React.FC<EmailSchedulerTabProps> = ({
               type="email"
               value={config.senderEmail}
               onChange={(e) => setConfig({ ...config, senderEmail: e.target.value })}
-              placeholder="horoscope@jyotishvani.live"
+              placeholder="horoscope@bhavishyajaano.com"
               className="w-full px-3.5 py-2.5 rounded-2xl bg-[#FAF9F6] border border-[#E8E6DF] text-xs font-bold text-[#3D3D3D] focus:outline-none focus:border-[#5C6B5A]"
             />
             <span className="text-[11px] text-[#7A7A7A] mt-1 block">From header address</span>

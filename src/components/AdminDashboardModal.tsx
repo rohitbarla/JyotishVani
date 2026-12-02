@@ -108,7 +108,7 @@ export const AdminDashboardModal: React.FC<AdminDashboardModalProps> = ({
     kendraLocation: "Kashi Vishwanath Corridor, Varanasi & Connaught Place, New Delhi",
     kendraStatus: "open",
     upiId: "9560169988@pthdfc",
-    upiPayeeName: "JyotishVani Kendra",
+    upiPayeeName: "BhavishyaJaano.com Kendra",
     trialDays: 3,
     planPrices: {
       trial: 0,
@@ -577,7 +577,7 @@ export const AdminDashboardModal: React.FC<AdminDashboardModalProps> = ({
             <div>
               <div className="flex items-center gap-2">
                 <h3 className="font-serif text-lg sm:text-xl font-bold text-[#3D3D3D]">
-                  JyotishVani Admin Management Portal
+                  BhavishyaJaano.com Admin Management Portal
                 </h3>
                 <span className="px-2.5 py-0.5 rounded-full bg-[#EDF3EC] text-[#5C6B5A] text-[10px] font-bold border border-[#8B9D83]/30">
                   Live Database Connected

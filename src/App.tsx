@@ -183,7 +183,7 @@ export default function App() {
     } catch (e) {
       console.error("Could not remove user session:", e);
     }
-    showToast("🕊️ You have been safely logged out from JyotishVani.");
+    showToast("🕊️ You have been safely logged out from BhavishyaJaano.com.");
   };
 
   const handleOpenRegister = (planId?: string, signId?: string) => {

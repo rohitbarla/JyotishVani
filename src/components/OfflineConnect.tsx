@@ -108,7 +108,7 @@ export const OfflineConnect: React.FC<OfflineConnectProps> = ({
                 </a>
 
                 <a
-                  href="mailto:support@jyotishvani.live"
+                  href="mailto:support@bhavishyajaano.com"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#F0EDDF] hover:bg-[#E8E6DF] border border-[#8B9D83]/40 text-[#5C6B5A] font-bold text-xs sm:text-sm transition-all cursor-pointer"
                 >
                   <Mail className="w-4 h-4 text-[#8B9D83]" />

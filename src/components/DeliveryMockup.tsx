@@ -208,16 +208,16 @@ export const DeliveryMockup: React.FC<DeliveryMockupProps> = ({
                 <div className="flex items-center justify-between pb-2 border-b border-white/20">
                   <div className="flex items-center gap-2">
                     <div className="w-7 h-7 rounded-full bg-[#8B9D83] border border-white/30 flex items-center justify-center text-xs font-bold text-white">
-                      JV
+                      BJ
                     </div>
                     <div>
                       <div className="text-xs font-bold text-white flex items-center gap-1.5">
-                        <span>JyotishVani Kendra</span>
+                        <span>BhavishyaJaano.com Kendra</span>
                         <span className="text-[9px] bg-white/20 text-[#FAF9F6] px-1.5 py-0.2 rounded-full font-medium">
                           Verified Sender
                         </span>
                       </div>
-                      <p className="text-[10px] text-white/80">horoscope@jyotishvani.org</p>
+                      <p className="text-[10px] text-white/80">horoscope@bhavishyajaano.com</p>
                     </div>
                   </div>
                   <div className="text-right">
@@ -324,7 +324,7 @@ export const DeliveryMockup: React.FC<DeliveryMockupProps> = ({
 
                 {/* Email Footer Notice */}
                 <div className="text-center pt-2 text-[10px] text-[#AFAFAF] space-y-1">
-                  <p>JyotishVani Kendra • Dedicated to Authentic Vedic Wisdom</p>
+                  <p>BhavishyaJaano.com Kendra • Dedicated to Authentic Vedic Wisdom</p>
                   <p className="text-[9px]">Delivered daily to your registered devotee email address. 1-click unsubscribe anytime.</p>
                 </div>
               </div>

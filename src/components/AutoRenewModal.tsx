@@ -75,7 +75,7 @@ export const AutoRenewModal: React.FC<AutoRenewModalProps> = ({
   const currentPlan = paidPlans.find((p) => p.id === selectedPlanId) || paidPlans[0];
 
   const upiId = dynamicSettings?.upiId || "9560169988@pthdfc";
-  const upiPayee = "JyotishVani Kendra";
+  const upiPayee = "BhavishyaJaano.com Kendra";
 
   const isExpired =
     user.status === "expired" ||
@@ -501,7 +501,7 @@ export const AutoRenewModal: React.FC<AutoRenewModalProps> = ({
               onClick={onClose}
               className="w-full mt-6 py-3.5 rounded-full bg-[#8B9D83] hover:bg-[#7A8C73] text-white font-bold text-sm shadow-sm transition-all cursor-pointer"
             >
-              Continue to JyotishVani
+              Continue to BhavishyaJaano.com
             </button>
           </div>
         )}

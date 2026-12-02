@@ -93,7 +93,7 @@ async function sendTwilioSms(mobile: string, otp: string): Promise<boolean> {
     const body = new URLSearchParams({
       To: formattedPhone,
       From: from,
-      Body: `Your JyotishVani Kendra verification OTP is ${otp}. Valid for 5 minutes. Do not share it with anyone.`,
+      Body: `Your BhavishyaJaano.com Kendra verification OTP is ${otp}. Valid for 5 minutes. Do not share it with anyone.`,
     });
 
     const response = await fetch(url, {
@@ -151,12 +151,12 @@ async function sendEmailOtp(email: string, name: string, otp: string): Promise<b
         });
 
     await transporter.sendMail({
-      from: config.senderEmail || process.env.SMTP_FROM || `"JyotishVani Kendra" <${smtpUser}>`,
+      from: config.senderEmail || process.env.SMTP_FROM || `"BhavishyaJaano.com Kendra" <${smtpUser}>`,
       to: email,
-      subject: `🕉️ Your JyotishVani Kendra Verification Code: ${otp}`,
+      subject: `🕉️ Your BhavishyaJaano.com Kendra Verification Code: ${otp}`,
       html: `
         <div style="font-family: Georgia, serif; max-width: 500px; margin: 0 auto; padding: 24px; border: 1px solid #E8E6DF; border-radius: 16px; background-color: #FAF9F6;">
-          <h2 style="color: #3D3D3D; margin-top: 0;">JyotishVani Kendra Verification</h2>
+          <h2 style="color: #3D3D3D; margin-top: 0;">BhavishyaJaano.com Kendra Verification</h2>
           <p style="color: #555;">Namaste <strong>${name || "Devotee"}</strong>,</p>
           <p style="color: #555;">Your one-time phone verification code for daily Vedic horoscope delivery is:</p>
           <div style="background-color: #EDF3EC; border: 1px dashed #8B9D83; padding: 16px; text-align: center; border-radius: 12px; margin: 20px 0;">
